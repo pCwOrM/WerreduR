@@ -34,7 +34,7 @@ SSRN sistemine giriş yaptıktan sonra **"Submit a Paper"** butonuna basarak aş
 
 ### [1] Title (Makale Başlığı)
 ```text
-Procedural Fractal Pedagogy: Resolving the Saturn School Disequilibrium Paradox in Self-Directed AI Education via Zero-Storage Mandelbrot Boundary Reflexes
+Procedural Fractal Pedagogy: Resolving the Saturn School Disequilibrium Paradox in Self-Directed AI Education via Constant-Storage Mandelbrot Boundary Reflexes
 ```
 
 ---
@@ -44,7 +44,7 @@ Procedural Fractal Pedagogy: Resolving the Saturn School Disequilibrium Paradox 
 SSRN arama kutusuna yazarların adını veya e-postasını yazarak sırayla ekleyiniz:
 
 1. **Zerrin Dağlı** *(First & Corresponding Author)*
-   * **Affiliation:** Mersin University & Yusuf Kalkavan Anatolian High School, Mersin, Turkey
+   * **Affiliation:** Mersin University, Mersin, Turkey
    * **ORCID:** `0000-0001-9490-6425`
    * **SSRN Author Page:** [`https://ssrn.com/author=13656028`](https://ssrn.com/author=13656028)
    * **Rol:** Primary Contact / Author
@@ -56,7 +56,7 @@ SSRN arama kutusuna yazarların adını veya e-postasını yazarak sırayla ekle
    * **Email:** `pcworm@pcworm.net` / `2254905+pCwOrM@users.noreply.github.com`
 
 3. **Dağhan Dağlı**
-   * **Affiliation:** Toros Science High School, MEV (Toros University), Mersin, Turkey
+   * **Affiliation:** Toros University, Mersin, Turkey
    * **ORCID:** `0009-0003-2492-8313`
    * **SSRN Author Page:** [`https://ssrn.com/author=13656048`](https://ssrn.com/author=13656048)
 
@@ -79,7 +79,7 @@ Across N = 1,000 self-directed trajectories (T = 120 instructional cycles), unco
 ### [4] Keywords (Anahtar Kelimeler)
 
 ```text
-Procedural Fractal Pedagogy, Artificial Intelligence in Education, AIED, Chaos Theory in Education, Reigeluth Systemic Transformation, Saturn School Paradox, Zone of Proximal Development, ZPD, Zero-Storage Neural Synthesis, Orbital Error Dynamics, Lean 4 Formal Verification, Intelligent Tutoring Systems, Cognitive Disequilibrium, Edge AI
+Procedural Fractal Pedagogy, Artificial Intelligence in Education, AIED, Chaos Theory in Education, Reigeluth Systemic Transformation, Saturn School Paradox, Zone of Proximal Development, ZPD, Constant-Storage Neural Synthesis, Orbital Error Dynamics, Lean 4 Formal Verification, Intelligent Tutoring Systems, Cognitive Disequilibrium, Edge AI
 ```
 
 ---
@@ -114,7 +114,7 @@ SSRN yükleme ekranında **"Browse SSRN Classifications"** altındaki listeden a
   * 🎯 **Classroom Instruction** *(Reigeluth Saturn okulu sınıf içi öğretim tasarımı ve dengesizlik koridoru)*
   * 🎯 **Secondary Education** *(Lise/K-12 ve ileri düzey adaptif müfredat uygulamaları)*
 * ✅ **Educational Technology, Media & Library Science Alert**  
-  *(AIED, Akıllı Öğretici Sistemler - ITS, Edge AI, Sıfır VRAM eğitim mimarisi)*
+  *(AIED, Akıllı Öğretici Sistemler - ITS, Edge AI, Sabit-Depolamalı (O(1)) eğitim mimarisi)*
 * ✅ **Educational Psychology & Cognition Alert**  
   *(Vygotsky ZPD, Reigeluth bilişsel dengesizlik - disequilibrium, öğrenci tükenmişlik/stres bastırma)*
 * ✅ **Educational Impact & Evaluation Research Alert**  
